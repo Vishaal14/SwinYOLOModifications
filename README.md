@@ -7,4 +7,4 @@ Further modifications such as Coordinate Attention, Feature Selection, replaceme
 
 All the files are runnable (no external imports required, all imports are mentioned within the file itself and will be installed during runtime) as is and it is generally preferable to run on a GPU to improve training speed.
 
-The dataset has been provided as a .zip file in the releases section owing to its large size. It can be accessed using this link (https://github.com/Vishaal14/SwinYOLOModifications/releases/download/v.1.0.0/Pascal-Voc-0712-Standard.zip).
+The dataset has been provided as a .zip file in the releases section owing to its large size. It can be accessed using this link (https://github.com/Vishaal14/SwinYOLOModifications/releases/download/v1.0.1/Pascal-Voc-0712-Standard.zip).
